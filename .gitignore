@@ -1,0 +1,23 @@
+# environnement virtuel
+venv/
+
+# gros fichiers de données brutes
+*.biom
+*.zip
+sequences-100nt_otus*
+ag-cleaned.txt
+ag-cleaned_L6.txt
+metadata_American_Gut*
+
+# fichiers CSV générés volumineux
+df_final_cleaned.csv
+df_final_CLR_cleaned.csv
+
+# caches Python/Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# fichiers système
+.DS_Store
+Thumbs.db
