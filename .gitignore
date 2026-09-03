@@ -2,13 +2,15 @@
 venv/
 
 # gros fichiers de données brutes
-*.biom
+*.biom 
 *.zip
 sequences-100nt_otus*
 ag-cleaned.txt
 ag-cleaned_L6.txt
 metadata_American_Gut*
 
+#fichiers pdf
+interpretation_analyse_differentielle_taxons.pdf
 # fichiers CSV générés volumineux
 df_final_cleaned.csv
 df_final_CLR_cleaned.csv
@@ -21,3 +23,10 @@ __pycache__/
 # fichiers système
 .DS_Store
 Thumbs.db
+
+# fichiers temporaires / exploratoires personnels
+bray_curtis_sample_ids.npy
+metadata_columns_print.html
+metadata_columns_compact.txt
+metadata_columns_grid.csv
+metada.docx
