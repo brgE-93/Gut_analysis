@@ -2,10 +2,9 @@
 venv/
 
 # gros fichiers de données brutes
-*.biom 
 *.zip
 sequences-100nt_otus*
-ag-cleaned.txt
+
 ag-cleaned_L6.txt
 metadata_American_Gut*
 
