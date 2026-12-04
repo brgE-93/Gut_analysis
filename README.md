@@ -161,7 +161,9 @@ Gut_Project/
 └── README.md
 ```
 
-**Note:** The original input datasets are not included in the repository and must be obtained separately. Processed datasets and LinDA result tables are retained to facilitate reuse without repeating the full analysis.
+
+**Note:** The raw American Gut Project input datasets are included in `data/raw/`. Processed datasets and LinDA result tables are also provided to facilitate reproducibility.
+
 
 ---
 
@@ -218,13 +220,15 @@ python -m pip install -r requirements.txt
 
 ### Step 3 — Prepare the Raw Data
 
-Download the original datasets from the [American Gut Project repository](https://ftp.microbio.me/AmericanGut/latest/).
+(we can can also: Download the original datasets from the [American Gut Project repository](https://ftp.microbio.me/AmericanGut/latest/)).
 
-Place the input files in:
+The raw American Gut Project datasets are included in this repository:
 
-```text
-data/raw/ag-cleaned.txt
-data/raw/otu_table_L6.biom
+- `data/raw/ag-cleaned.txt`
+- `data/raw/otu_table_L6.biom`
+
+No additional download is required to reproduce the preprocessing workflow.
+
 ```
 
 ### Step 4 — Run Preprocessing
